@@ -1,0 +1,615 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css.map">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Dancing+Script:wght@400..700&family=Playball&family=Signika+Negative:wght@300..700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Varela+Round&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,700;0,900;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,700;0,900;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+
+    </head>
+    <body>        
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-md bg-white fixed-top custom-navbar ">
+            <div class="container-fluid position-abolute ">
+                <a class="navbar-brand ms-2" href="#"><img class="logo" src="images/WhatsApp Image 2025-09-25 at 5.59.43 PM.jpeg" alt="" ></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 p-1 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link  fw-bold ms-lg-3 mt-1 p-lg-2 p-sm-1" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link  fw-bold ms-lg-3 me-lg-3 mt-1 p-lg-2 p-sm-1" href="#">SDGs</a>
+                        </li>
+                        <button class="btn dropdown-btn">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="A-dropdown ">A</span>bout
+                                </a>
+                                <ul class="dropdown-menu mt-3 ">
+                                    <li><a class="dropdown-item " href="#">Sustainable Goals</a></li>
+                                    <li><a class="dropdown-item" href="#">Projects</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">Success Stories</a></li>
+                                    <li><a class="dropdown-item" href="#">Contact Info</a></li>
+                                    <li><a class="dropdown-item" href="#">Team</a></li>
+                                    <li><a class="dropdown-item" href="#">FAQ</a></li>
+                                </ul>
+                            </li>
+                        </button>
+                        <li class="nav-item ">
+                            <a class="nav-link  fw-bold ms-lg-3 mt-1 p-lg-2 p-sm-1" href="#">Contact</a>
+                        </li>
+                    </ul>
+                    <form class=" d-md-none d-lg-flex" role="search">
+                        <input class="form-control nav-input me-3 " type="search" placeholder="Search"
+                            aria-label="Search" />
+                        <button class="btn me-2 fw-bold custom-button mt-3 mt-md-0 p-md-2" type="button">Search</button>
+                        <button type="button" class="btn fw-bold custom-button mt-3 mt-md-0 p-md-2 " data-bs-toggle="modal"
+                            data-bs-target="#myModal">
+                            Login
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <div class="modal fade" id="myModal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header mod-header">
+                        <h1 class="modal-title fs-5">Login</h1>
+                        <button type="button" class="btn-close bg-light " data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3">
+                                <label for="email" class="col-form-label">Email Address:</label>
+                                <input type="email" class="form-control" id="email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="col-form-label">Password</label>
+                                <input type="password" class="form-control" id="password">
+                            </div>
+                        </form>
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" role="switch" id="remember" checked>
+                            <label class="form-check-label" for="remember">Remember me</label>
+                        </div>
+                    </div>
+                    <div class="modal-footer d-flex justify-content-between">
+                        <button type="button" class="btn custom-button">Login</button>
+                        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Home carousel  -->
+        <div id="HomeCarousel" class="carousel slide position-relative">
+            <div class="icon-div sticky-top">
+                <i class="fa-brands fa-facebook icon-home"></i>
+                <i class="fa-brands fa-whatsapp icon-home"></i>
+                <i class="fa-brands fa-twitter icon-home"></i>
+                <i class="fa-brands fa-linkedin-in icon-home"></i>
+                <i class="fa-brands fa-instagram icon-home"></i>
+            </div>
+            <div class="carousel-indicators p-2">
+                <button type="button" data-bs-target="#HomeCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+                    aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#HomeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#HomeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#HomeCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active c-item">
+                    <img src="images/pi16.jpg" class="d-block w-100 c-img" alt="...">
+                    <div class="carousel-caption d-block bg-dark bg-opacity-50 rounded ps-3 pe-3">
+                        <h3 class="fs-3">Green Future</h3>
+                        <p> A vibrant vision of sustainable living — protecting nature, conserving resources, and creating a healthier planet for generations to come.</p>
+                        <button class="btn mb-3 fw-bold custom-button" type="button">Show More</button>
+                    </div>
+                </div>
+                <div class="carousel-item c-item">
+                    <img src="images/pi4.jpg" class="d-block w-100 c-img" alt="...">
+                    <div class="carousel-caption d-block bg-dark bg-opacity-50 rounded ps-3 pe-3">
+                        <h3 class="fs-3">Sustainable Future</h3>
+                        <p>Embrace the freshness of a greener world — where communities and nature thrive together.</p>
+                        <button class="btn mb-3 fw-bold custom-button" type="button">Show More</button>
+                    </div>   
+                </div>
+                <div class="carousel-item c-item">
+                    <img src="images/pi3.jpg" class="d-block w-100 c-img" alt="...">
+                    <div class="carousel-caption d-block bg-dark bg-opacity-50 rounded ps-3 pe-3">
+                        <h3 class="fs-3">Biodiversity</h3>
+                        <p>Discover the richness of our planet — diverse ecosystems that sustain life and balance nature.</p>
+                        <button class="btn mb-3 fw-bold custom-button" type="button">Show More</button>
+                    </div>
+                </div>
+                <div class="carousel-item c-item">
+                    <img src="images/pi2.jpg" class="d-block w-100 c-img" alt="...">
+                    <div class="carousel-caption d-block bg-dark bg-opacity-50 rounded ps-3 pe-3">
+                        <h3 class="fs-3">Clean Energy</h3>
+                        <p>Pure renewable energy — the secret to a sustainable, eco-friendly future.</p>
+                        <button class="btn mb-3 fw-bold custom-button" type="button">Show More</button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#HomeCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#HomeCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-- welcome section -->
+        <div class="container-fluid p-3 ps-4 welcome-div" style="background-color: var(--white-color);">
+            <h3 class="welcome-h3 fs-3" style="color:var(--darkgreen-color);">Welcome</h3>
+            <p>Welcome to our Sustainable World! Your hub for learning, exploring, and supporting eco-friendly initiatives. Together, we can build a greener planet, protect resources, and ensure a better future for all.</p>
+            <button class="btn mb-3 fw-bold custom-button" type="button">Show More</button>
+        </div>
+        <hr>
+
+        <!-- accrodion -->
+        <div class="container-fluid sec3 text-center p-5 text-light fs-3 rounded my-2" style="background-color: var(--darkgreen-color);">
+            Sustainable and Healthy Future
+        </div>
+        <div class="accordion mb-5 " id="accrodion">
+            <div class="accordion-item shadow-sm bg-light rounded ">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                        aria-expanded="true" aria-controls="collapseOne">
+                        <h2 class="fs-5">Our Commitment</h2>
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accrodion">
+                    <div class="accordion-body">
+                        We are dedicated to promoting a sustainable lifestyle and protecting the planet. At the heart of our mission is care for nature, responsible consumption, and renewable solutions. Every step we take — from conserving resources to empowering communities — is driven by our commitment to building a greener tomorrow.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item  shadow-sm  bg-light rounded">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        <h2 class="fs-5">Natural Resources</h2>
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accrodion">
+                    <div class="accordion-body">
+                        We believe in protecting natural resources through sustainable practices. By encouraging eco-friendly choices and reducing waste, we ensure that the environment remains safe and balanced. Together, we can preserve nature’s gifts for future generations.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item  shadow-sm  bg-light rounded">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        <h2 class="fs-5">Accessible Sustainability</h2>
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accrodion">
+                    <div class="accordion-body">
+                        We strive to make sustainability simple and accessible to everyone. Whether it’s clean energy, recycling, or community projects, our mission is to deliver solutions that are convenient, impactful, and beneficial for both people and the planet.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--textaria-cards  -->
+        <div class="card search-card mb-1" style="background-color: var(--white-color);">
+            <div class="card-header text-center fs-4 text-light" style="background-color: var(--darkgreen-color);">
+                Search for Sustainable Topics
+            </div>
+            <div class="card-body mx-2">
+                <p class="card-text">Looking for information about clean energy, recycling, or the UN Sustainable Development Goals? <a href="#" class="text-decoration-none"
+                    style="color:var(--green-color);">
+                    Start your search here</a> 
+                </p>
+                <button id="btn1" type="button" class="btn custom-button">
+                    Save
+                </button>
+                <span id="span1">saved</span>
+            </div>
+            <textarea class=" mx-4 mt-2 mb-4 p-3 rounded" placeholder="search"></textarea>
+        </div>
+        <hr>
+        <div class="card search-card mb-1" style="background-color: var(--white-color);">
+            <div class="card-header text-center fs-4 text-light" style="background-color: var(--darkgreen-color);">
+                Tell us your feedback on our website and initiatives
+            </div>
+            <div class="card-body mx-2">
+                <p class="card-text">If you want to save Your Feedback, <a href="#" class="text-decoration-none"
+                    style="color:var(--green-color);">click
+                    here.</a> 
+                </p>
+                <button id="btn2" type="button" class="btn custom-button">
+                    Save
+                </button>
+                <span id="span2">saved</span>
+            </div>
+            <textarea class=" mx-4 mt-2 mb-4 p-3 rounded" placeholder="search"></textarea>
+        </div>
+        <hr>
+        <div class="card search-card mb-1" style="background-color: var(--white-color);">
+            <div class="card-header text-center  fs-4 text-light" style=" background-color: var(--darkgreen-color);">
+               You can inquire about anything
+            </div>
+            <div class="card-body mx-2">
+                <p class="card-text">Have a question about sustainability, clean energy, or eco-friendly practices? We’re here to help! <a href="#" class="text-decoration-none"
+                    style="color:var(--green-color);">We’re here to help!</a> 
+                </p>
+                <button id="btn3" type="button" class="btn custom-button">
+                    Save
+                </button>
+                <span id="span3">saved</span>
+            </div>
+            <textarea class=" mx-4 mt-2 mb-4 p-3 rounded" placeholder="search"></textarea>
+        </div>
+        <hr>
+
+        <!-- products section -->
+        <div class="container-fluid fixed-img1"></div>
+        <div class="container-fluid sec3 text-center p-3 text-light fs-3 mb-5"
+            style="background-color: var(--darkgreen-color);">
+            Sustainable Development Goals (SDGs)
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card p-2 mx-auto productCard" style="width: 20rem;">
+                        <img src="images/p5.jpg" style="height: 300px;" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h4 class="card-title d-flex">Bright Future</h4>
+                                <a href="#" class="btn custom-button d-flex">Read More</a>
+                            </div>
+                            <p class="card-text">Dignity & Equality</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card p-2 mx-auto productCard" style="width: 20rem;">
+                        <img src="images/p6.jpg" style="height: 300px;" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h4 class="card-title d-flex">Full Plates</h4>
+                                <a href="#" class="btn custom-button d-flex">Read More</a>
+                            </div>
+                            <p class="card-text">Food Security</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card p-2 mx-auto productCard" style="width: 20rem;">
+                        <img src="images/p7.jpg" style="height: 300px;" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h4 class="card-title d-flex">Good Health </h4>
+                                <a href="#" class="btn custom-button d-flex">Read More</a>
+                            </div>
+                            <p class="card-text">Care & Well-being</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card p-2 mx-auto productCard" style="width: 20rem;">
+                        <img src="images/pi8.jpg" style="height: 300px;" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h4 class="card-title d-flex">Open Books</h4>
+                                <a href="#" class="btn custom-button d-flex">Read More</a>
+                            </div>
+                            <p class="card-text">Inclusive Learning</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card p-2 mx-auto productCard" style="width: 20rem;">
+                        <img src="images/p9.jpg" style="height: 300px;" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h4 class="card-title d-flex">Pure Drops</h4>
+                                <a href="#" class="btn custom-button d-flex">Read More</a>
+                            </div>
+                            <p class="card-text">Water & Sanitation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card p-2 mx-auto productCard" style="width: 20rem;">
+                        <img src="images/pi10.jpg" style="height: 300px;" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h4 class="card-title d-flex">Green Power</h4>
+                                <a href="#" class="btn custom-button d-flex">Read More</a>
+                            </div>
+                            <p class="card-text">Clean Energy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mb-4 justify-content-center">
+                <div class="col-12 col-md-5 mb-3">
+                    <div class="card p-2 mx-auto productCard" style="width: 20rem;">
+                        <img src="images/pii11.jpg" style="height: 300px;" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h4 class="card-title d-flex">Strong Hands</h4>
+                                <a href="#" class="btn custom-button d-flex">Read More</a>
+                            </div>
+                            <p class="card-text">Work & Growth</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-5 mb-3">
+                    <div class="card p-2 mx-auto productCard" style="width: 20rem;">
+                        <img src="images/pi12.jpg" style="height: 300px;" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h4 class="card-title d-flex">Cool Planet</h4>
+                                <a href="#" class="btn custom-button d-flex">Read More</a>
+                            </div>
+                            <p class="card-text">Climate Action.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid fixed-img2"></div>
+        <hr>
+
+        <!-- team-section -->
+        <div class="container-fluid sec3 text-center p-3 text-light fs-2 mb-5" style="background-color: var(--darkgreen-color);">
+            Changemakers in Sustainability
+        </div>
+        <div class="container ">
+            <div class="row d-flex justify-content-between ps-5 ps-md-0 pe-5 pe-md-0">
+                <div class="col-12 col-md-6 col-lg-4 mb-3 ">
+                    <div class="card text-bg-dark teamCard">
+                        <img src="images/p13.jpg" class="card-img" style="height:420px ;" alt="...">
+                        <div class="card-img-overlay">
+                            <h5 class="card-title fs-4" style="color: var(--green-color);">Forests</h5>
+                            <p class="card-text"><small><i class="fa-solid fa-clock"></i>&nbsp;&nbsp;08 October 2004</small></p>
+                            <div class="small-img">
+                                <img src="images/p13.jpg" alt="" style="width: 130px;height: 150px;" class="rounded-circle border">
+                                <p class=" pt-2 fs-5">Wangari Maathai<br><small>wangari.m@example.com</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3 ">
+                    <div class="card text-bg-dark teamCard">
+                        <img src="images/p14.jpg" class="card-img" style="height:420px ;" alt="...">
+                        <div class="card-img-overlay">
+                            <h5 class="card-title fs-4" style="color: var(--green-color);">Climate</h5>
+                            <p class="card-text"><small><i class="fa-solid fa-clock"></i>&nbsp;&nbsp;23 September 2019</small></p>
+                            <div class="small-img">
+                                <img src="images/p14.jpg" alt="" style="width: 130px;height: 150px;" class="rounded-circle border">
+                                <p class=" pt-2 fs-5">Greta Thunberg<br><small>greta.t@example.com</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card text-bg-dark teamCard">
+                        <img src="images/s200_farouk.el-baz.jpg" class="card-img" style="height:420px ;" alt="...">
+                        <div class="card-img-overlay ">
+                            <h5 class="card-title fs-4" style="color: var(--green-color);">Science</h5>
+                            <p class="card-text fw-100"><small><i class="fa-solid fa-clock"></i>&nbsp;&nbsp;15 March 2015</small></p>
+                            <div class="small-img">
+                                <img src="images/s200_farouk.el-baz.jpg" alt="" style="width: 130px;height: 150px;" class="rounded-circle border">
+                                <p class=" pt-2 fs-5">Farouk El-Baz<br><small>farouk.elbaz@example.com</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <!-- podcast-section -->
+        <h2 class="mt-4 text-center podcast-title fs-1" style="color: var(--darkgreen-color);">Latest Podcasts</h2>
+        <div class="container my-4 ">
+            <div class="card mb-5 podcast-card1">
+                <div class="row ">
+                    <div class="col-md-8 " >
+                        <div class="card-body pt-5 ps-4">
+                            <h3 class="card-title" style="color: var(--darkgreen-color);">Climate Action Now</h3>
+                            <p class="date pt-2"><i class="fa-solid fa-calendar-days"></i> Mon, July 15th 2024</p>
+                            <p class="card-text pt-3">Climate change is a present reality shaping lives across the globe. This episode uncovers how renewable energy, sustainable farming, and collective action are reducing emissions and building resilience. Experts and activists share their visions for a greener tomorrow. A call for urgent steps to protect the planet.</p>
+                            <div>
+                                <button class=" d-inline podcast-btn"><i class="fa-regular fa-bookmark "></i> Podcast</button>
+                                <button class=" d-inline podcast-btn ms-2 me-2"><i class="fa-regular fa-clock"></i> 48 min</button>
+                                <button class=" d-inline podcast-btn play-button" style="color: var(--green-color);"><i class="fa-regular fa-circle-play"></i> Play </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 " style="height: 330px;" >
+                        <img src="images/pdi1.jpg" class="img-fluid podcast-img rounded-end" alt="Podcast Image">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="card mb-5 podcast-card2">
+                <div class="row ">
+                    <div class="col-md-4 " style="height: 330px;">
+                        <img src="images/pd2.jpg" class="img-fluid podcast-img   rounded-start" alt="Podcast Image">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body pt-5 ps-4">
+                            <h3 class="card-title" style="color: var(--darkgreen-color);">Green Cities of Tomorrow</h3>
+                            <p class="date pt-2"><i class="fa-solid fa-calendar-days"></i> Wed, July 24th 2024</p>
+                            <p class="card-text pt-3">Cities are transforming into eco-friendly hubs of innovation and growth. This podcast explores green buildings, clean transport, and urban farming as pathways to sustainable living. Architects and leaders share real solutions from around the world. A fresh look at the future of urban life.</p>
+                            <div>
+                                <button class=" d-inline podcast-btn"><i class="fa-regular fa-bookmark "></i> Podcast</button>
+                                <button class=" d-inline podcast-btn ms-2 me-2"><i class="fa-regular fa-clock"></i> 40 min</button>
+                                <button class=" d-inline podcast-btn play-button" style="color: var(--green-color);"><i   class="fa-regular fa-circle-play"></i>  Play </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container my-4">
+            <div class="card mb-5 podcast-card1 ">
+                <div class="row ">
+                    <div class="col-md-8">
+                        <div class="card-body pt-5 ps-4">
+                            <h3 class="card-title" style="color: var(--darkgreen-color);">Zero Hunger Stories</h3>
+                            <p class="date pt-2"><i class="fa-solid fa-calendar-days"></i>Sun, August 4th 2024</p>
+                            <p class="card-text pt-3">Hunger remains one of the world’s greatest challenges, but solutions are emerging. In this episode, we spotlight farmers, innovators, and community projects fighting food insecurity. Sustainable practices are bringing healthy meals to millions. A journey of hope toward a hunger-free future.</p>
+                            <div>
+                                <button class=" d-inline podcast-btn"><i class="fa-regular fa-bookmark "></i> Podcast</button>
+                                <button class=" d-inline podcast-btn ms-2 me-2"><i class="fa-regular fa-clock"></i> 50 min</button>
+                                <button class=" d-inline podcast-btn play-button" style="color: var(--green-color);"><i class="fa-regular fa-circle-play"></i>  Play </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 " style="height: 330px;">
+                        <img src="images/pd3.jpg" class="img-fluid podcast-img   rounded-end" alt="Podcast Image">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container mb-5">
+            <div class="card mb-5 podcast-card2">
+                <div class="row ">
+                    <div class="col-md-4 " style="height: 350px;">
+                        <img src="images/pd4.jpg" class="img-fluid podcast-img   rounded-end" alt="Podcast Image">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body pt-5 ps-4">
+                            <h3 class="card-title" style="color: var(--darkgreen-color);">The Future of Water</h3>
+                            <p class="date pt-2"><i class="fa-solid fa-calendar-days"></i> Tue, August 20th 2024</p>
+                            <p class="card-text pt-3">Water is life, yet access is at risk in many parts of the world. This podcast dives into conservation, new technologies, and community efforts that secure clean water for all. From protecting rivers to managing waste, solutions are within reach. An exploration of why every drop matters.</p>
+                            <div>
+                                <button class=" d-inline podcast-btn"><i class="fa-regular fa-bookmark "></i>Podcast</button>
+                                <button class=" d-inline podcast-btn ms-2 me-2"><i class="fa-regular fa-clock"></i>  52 min</button>
+                                <button class=" d-inline podcast-btn play-button" style="color: var(--green-color);"><i class="fa-regular fa-circle-play"></i> Play </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- links section -->
+        <h2 class="text-center news-title fs-0.7 mt-5 mb-4" style="color: var(--darkgreen-color);">Together for a Sustainable Future</h2>
+        <div class="container">
+            <div class="row d-flex justify-content-between mx-auto">
+                <div class="col-12 col-md-6 col-lg-3 mb-3 join-item text-center">
+                    <p><a href="#" class="text-decoration-none fs-4 " style="color: var(--darkgreen-color);">Stay Updated</a></p>
+                    <i class="fa-brands fa-twitter text-primary join-icon"></i>
+                    <p><a href="#" class="text-decoration-none fs-5" style="color: var(--green-color);">Go to link</a></p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3  mb-3 join-item text-center">
+                    <p><a href="#" class="text-decoration-none fs-4 " style="color: var(--darkgreen-color);">Join the Community</a> </p>
+                    <i class="fa-brands fa-whatsapp text-success join-icon"></i>
+                    <p><a href="#" class="text-decoration-none fs-5" style="color: var(--green-color);">Go to link</a></p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3  mb-3 join-item text-center">
+                    <p><a href="#" class="text-decoration-none fs-4 " style="color: var(--darkgreen-color);">Like the page </a></p>
+                    <i class="fa-brands fa-linkedin-in text-primary join-icon"></i>
+                    <p><a href="#" class="text-decoration-none fs-5" style="color: var(--green-color);">Go to link</a> </p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3  mb-3 join-item text-center mb-3">
+                    <p><a href="#" class="text-decoration-none fs-4 " style="color: var(--darkgreen-color);">Inspire</a></p>
+                    <i class="fa-brands fa-instagram text-danger join-icon"></i>
+                    <p><a href="#" class="text-decoration-none fs-5" style="color: var(--green-color);">Go to link</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer section -->
+        <footer class="container-fluid mt-4 " style="background-color: var(--darkgreen-color); max-height: 800px;">
+            <div class="row">
+                <div class="col-lg-4 col-md-12 text-center footer-links">
+                    <hr class="text-white">
+                    <span class="text-white fs-3 ">Contact</span>
+                    <hr class="text-white ">
+                    <a href="#" class="d-block p-2 text-decoration-none ">Tel: +20170-45385</a>
+                    <a href="#" class="d-block p-2 text-decoration-none">Address: Cairo, Egypt</a>
+                    <a href="#" class="d-block p-2 text-decoration-none">Email: sustainability123@gmail.com</a>
+                </div>
+                <div class="col-lg-4 col-md-12 text-center footer-links">
+                    <hr class="text-white">
+                    <span class="text-white fs-3">About</span>
+                    <hr class="text-white">
+                    <a href="#" class="d-block p-2 text-decoration-none ">About us</a>
+                    <a href="#" class="d-block p-2 text-decoration-none ">Our Mission</a>
+                    <a href="#" class="d-block p-2 text-decoration-none ">Our Projects</a>
+                </div>
+                <div class="col-lg-4 col-md-12 text-center footer-links">
+                    <hr class="text-white">
+                    <span class="text-white fs-3">Resources</span>
+                    <hr class="text-white">
+                    <a href="#" class="d-block p-2 text-decoration-none ">Articles & Blogs</a>
+                    <a href="#" class="d-block p-2 text-decoration-none ">Podcasts</a>
+                    <a href="#" class="d-block p-2 text-decoration-none ">Videos</a>
+                </div>
+            </div>
+            <hr class="text-white">
+            <p class="text-light text-center">Inspiring Change for Sustainability © Zahra 2025</p>
+            <hr class="text-white">
+        </footer>
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/all.min.js"></script>
+        <script src="js/script.js"></script>
+
+
+        <script>
+            const buttons = [
+                { btnId: "btn1", spanId: "span1" },
+                { btnId: "btn2", spanId: "span2" },
+                { btnId: "btn3", spanId: "span3" }
+            ];
+
+            buttons.forEach(item => {
+                const btn = document.getElementById(item.btnId);
+                const span = document.getElementById(item.spanId);
+
+                
+                span.style.display = "none";
+
+                btn.addEventListener("click", function () {
+                    alert("Your Search has saved");
+                    span.textContent = "Copied";
+                    span.className = "copied-badge"; 
+                    span.style.display = "inline-block";
+
+                    setTimeout(() => {
+                        span.classList.add("hide");
+
+                        setTimeout(() => {
+                            span.style.display = "none";
+                            span.className = ""; 
+                        }, 500);
+                    }, 2500);
+                });
+            });
+        </script>
+
+    </body>
+</html>

@@ -1,0 +1,298 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Varela Round", sans-serif;
+}
+:root {
+    --light-green-color: #a2da1c;
+    --green-color: #699403;
+    --darkgreen-color: #133236;
+    --white-color: #F7F5EB;
+}
+.navbar{
+    z-index: 2;
+}
+.custom-navbar {
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+.logo{
+    width: 150px;
+    height: 50px;
+    background-size: cover;
+}
+.navbar a {
+    color: var(--green-color);
+}
+.navbar .dropdown-btn {
+    outline: 1px solid var(--green-color);
+    padding: 3px 4px;
+    transition: 0.1s;
+    max-width: 90px;
+    max-height: 50px;
+}
+.navbar .dropdown-btn:hover .A-dropdown {
+    color: red;
+}
+.navbar .dropdown-btn:hover {
+    transform: scale(1.03);
+}
+@media (max-width: 576px) {
+    .navbar .dropdown-menu {
+        width: 450px;
+    }
+}
+@media (max-width: 367px) {
+    .navbar .dropdown-menu {
+        width: 300px;
+    }
+}
+.navbar-nav .nav-link {
+  border: 1px solid transparent;   
+  border-radius: 5px;             
+  padding: 5px 12px;              
+  transition: all 0.3s ease;      
+}
+.navbar-nav .nav-link:not(.dropdown-toggle):hover {
+  border: 1px solid  #699403; 
+  border-radius: .375rem;
+  color: #000000;
+}
+.custom-button {
+    background-color: var(--green-color);
+    color: white;
+    border: none;
+}
+.custom-button:hover {
+    background-color: rgba(105, 148, 3, 0.8);
+}
+.navbar::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 40px;
+    background-color: var(--green-color);
+    top: 15px;
+    left: 190px;
+}
+.navbar .nav-input {
+    border: 1px solid var(--green-color);
+}
+.mod-header {
+    background-color: var(--green-color);
+    color: white;
+}
+.c-item {
+    height: 100vh;
+}
+.c-img {
+    height: 100%;
+}
+.icon-div {
+    width: 48px;
+    height: 250px;
+    position: absolute;
+    position: fixed;
+    top: 200px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 10;
+    gap: 6px;
+}
+.icon-home {
+    background-color: var(--darkgreen-color);
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 28px;
+    border-radius: 6px;
+    z-index: 10;
+}
+.icon-home:hover {
+    background-color: #567074;
+    color: white;
+}
+.fixed-img1 {
+    width: 100%;
+    height: 250px;
+    background-size: cover;
+    background-image: url(../images/pi16.jpg);
+    background-attachment: fixed;
+}
+.productCard {
+    position: relative;
+}
+.productCard::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background-color: var(--light-green-color);
+    transition: 0.8s ease;
+    opacity: 0;
+    border-radius: 5px;
+}
+.productCard:hover::before {
+    width: 100%;
+    height: 100%;
+    opacity: 0.2;
+}
+.productCard::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    background-color: var(--light-green-color);
+    transition: 0.8s ease;
+    opacity: 0;
+    border-radius: 5px;
+}
+.productCard:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.2;
+}
+.fixed-img2 {
+    width: 100%;
+    height: 250px;
+    background-size: cover;
+    background-image: url(../images/pi15.jpg);
+    background-attachment: fixed;
+}
+.card-img-overlay {
+    background-color: rgba(0, 0, 0, 0.7);
+    transition: 1s;
+}
+.small-img {
+    position: absolute;
+    top: 190px;
+}
+.teamCard {
+    transition: 0.3s;
+    margin-bottom: 40px;
+}
+.teamCard:hover {
+    transform: scale(0.9);
+}
+.teamCard:hover .card-img-overlay {
+    background-color: rgb(105, 148, 3, 0.7);
+}
+.podcast-card1 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 10% 100%);
+    transition: 1s;
+}
+@media (max-width: 768px) {
+  .podcast-card1 img {
+    clip-path: none;      
+    height: 100%;
+    width: 100%;
+    border-radius: 0 !important; 
+    transform: none !important;
+  }
+  .podcast-card1 .col-md-4 {
+    order: -1;
+  }
+}
+.podcast-card1,.podcast-card2 {
+    box-shadow: 1px 1px 30px 2px var(--green-color);
+    border: none;
+    overflow: hidden;
+}
+.podcast-card2 img {
+    object-fit: cover;
+    height: 100%;
+    width: 100% !important;
+    clip-path: polygon(0% 100%, 0% 0%, 100% 0%, 90% 100%);
+    transition: 1s;
+}
+@media (max-width: 768px) {
+  .podcast-card2 img {
+    clip-path: none;     
+    object-fit: contain; 
+    height: auto;
+    width: 100%;
+    border-radius: 0 !important; 
+    transform: none !important; 
+  }
+}
+.podcast-card1:hover img,.podcast-card2:hover img {
+    transform: scale(1.05);
+}
+.date {
+    position: relative;
+}
+.date::after {
+    content: "";
+    position: absolute;
+    width: 130px;
+    height: 5px;
+    background-color: var(--green-color);
+    border-radius: 2px;
+    left: 0;
+    bottom: -10px;
+}
+.podcast-btn {
+    width: 110px;
+    height: 35px;
+    border: 2px solid var(--green-color);
+    border-radius: 5px;
+}
+.podcast-btn:hover {
+    background-color: rgb(0, 0, 0, 0.3);
+}
+.play-button:hover {
+    background-color: rgb(105, 148, 3, 0.7);
+    color: white;
+}
+.join-item {
+    height: 200px;
+    box-shadow: 0.7px 0.7px 20px 3px var(--green-color);
+    padding: 20px 5px;
+    width: 250px;
+    margin: auto;
+    
+}
+.join-icon {
+    box-shadow: 0.9px 0.9px 14px 0.9px var(--darkgreen-color);
+    background-color: black;
+    font-size: 45px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    width: 50px;
+    height: 50px;
+    padding: 2px;
+}
+.footer-links a {
+    color: white;
+}
+.footer-links a:hover {
+    color: var(--light-green-color);
+}
+.copied-badge {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+  background: #a2da1c; 
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  opacity: 1;
+  transition: opacity 0.5s ease, transform 0.3s ease;
+}
+.copied-badge.hide {
+  opacity: 0;
+  transform: translateY(-6px);
+}
